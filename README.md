@@ -1,4 +1,4 @@
-# CSD-MM + CW-TTA (GW-OT)
+# CSD-MM + CW-TTA
 
 Class-Specific Disentangled Multi-Modal Feature Representation Learning for Test-Time Adaptation in Brain Tumor Segmentation.
 
